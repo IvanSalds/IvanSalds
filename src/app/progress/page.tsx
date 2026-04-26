@@ -1,0 +1,9 @@
+export default function ProgressPage() {
+    return (
+      <main className="min-h-screen p-10">
+        <h1 className="text-3xl font-bold">Progreso</h1>
+        <p className="mt-4">Registro y seguimiento del avance físico.</p>
+      </main>
+    );
+  }
+  
